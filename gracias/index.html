@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gracias · A Cuatro</title>
+<meta name="description" content="Su acceso directo a A Cuatro: servicio por WhatsApp, cuidado de su cocina y recomendaciones.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#013C4D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--profundo:#013C4D;--petroleo:#1C5C72;--turquesa:#37B8D7;--celeste-suave:#DDEFF4;--arena:#EEEBEA;--crema:#F6F0DC;--grafito:#2E2E2D;--gris:#5E5E5D;--f:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--arena);color:var(--grafito);font:400 16px/1.55 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{background:var(--profundo);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 36px) 24px 40px;text-align:center}
+.mark{width:96px;height:auto;color:var(--turquesa);display:block;margin:0 auto 24px}
+h1{font-weight:600;font-size:28px;line-height:1.2;margin:0 auto 10px;max-width:22ch;letter-spacing:-.01em}
+.top p{margin:0 auto;max-width:34ch;color:rgba(255,255,255,.78);font-size:15px}
+main{max-width:480px;margin:-22px auto 0;padding:0 16px calc(env(safe-area-inset-bottom,0px) + 32px)}
+.card{background:#fff;border-radius:16px;padding:8px;box-shadow:0 1px 2px rgba(1,60,77,.06),0 8px 24px rgba(1,60,77,.08)}
+.btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 14px;border-radius:12px;text-decoration:none;border:0;background:transparent;width:100%;font:inherit;text-align:left;cursor:pointer;color:var(--grafito)}
+.btn+.btn{border-top:1px solid var(--arena);border-radius:0 0 12px 12px}
+.btn:hover{background:var(--celeste-suave)}
+.btn:focus-visible{background:var(--celeste-suave);outline:2px solid var(--turquesa);outline-offset:2px}
+.btn .ic{flex:0 0 40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--celeste-suave);color:var(--profundo)}
+.btn .ic svg{width:22px;height:22px}
+.btn b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+.btn small{display:block;color:var(--gris);font-size:13px;line-height:1.35}
+.btn .go{margin-left:auto;color:var(--turquesa);font-size:20px}
+.btn.primary{background:var(--profundo);color:#fff;border-radius:12px}
+.btn.primary .ic{background:var(--turquesa);color:var(--profundo)}
+.btn.primary small{color:rgba(255,255,255,.75)}
+.btn.primary:hover,.btn.primary:focus-visible{background:var(--petroleo)}
+.btn.primary+.btn{border-top:0;margin-top:4px;border-radius:12px}
+h2{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--petroleo);margin:32px 4px 12px}
+.care{background:#fff;border-radius:16px;padding:6px 18px;box-shadow:0 1px 2px rgba(1,60,77,.06)}
+details{border-bottom:1px solid var(--arena)}
+details:last-child{border-bottom:0}
+summary{list-style:none;cursor:pointer;padding:16px 28px 16px 0;font-weight:500;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:2px;top:12px;font-size:22px;color:var(--turquesa);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin:-4px 0 16px;color:var(--gris);font-size:15px}
+.note{margin:28px 4px 0;font-size:13px;color:var(--gris);text-align:center}
+.note a{color:var(--petroleo);font-weight:500}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translateX(-50%);background:var(--grafito);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg class="mark" role="img" aria-label="A Cuatro" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3059 1758" fill="currentColor" fill-rule="evenodd"><path d="M1188 1 L1160 15 L1150 25 L1144 36 L1142 59 L1148 83 L1815 1724 L1823 1737 L1833 1747 L1845 1754 L1855 1757 L1875 1757 L1885 1754 L1898 1747 L1909 1736 L1915 1725 L1919 1702 L1914 1679 L1253 51 L1237 22 L1226 11 L1207 1 L1188 1ZM1655 1 L1631 13 L1622 22 L1615 35 L1613 64 L1618 83 L2284 1722 L2295 1740 L2313 1753 L2328 1757 L2345 1757 L2356 1754 L2375 1740 L2388 1718 L3047 97 L3058 65 L3059 53 L3055 34 L3049 23 L3033 9 L3012 0 L2997 0 L2980 7 L2970 14 L2961 24 L2951 42 L2941 71 L2404 1392 L2338 1554 L2335 1557 L1720 44 L1707 22 L1693 9 L1672 0 L1655 1ZM275 0 L248 13 L234 29 L228 49 L231 74 L439 584 L442 594 L442 606 L11 1668 L0 1690 L0 1716 L6 1729 L26 1749 L37 1754 L61 1758 L958 1757 L974 1753 L985 1747 L996 1736 L1002 1725 L1004 1699 L998 1674 L565 607 L566 590 L719 213 L726 202 L1343 1720 L1352 1736 L1363 1747 L1375 1754 L1385 1757 L1405 1757 L1425 1749 L1439 1736 L1447 1719 L1448 1694 L1443 1677 L789 66 L773 31 L766 21 L748 6 L732 0 L717 0 L695 11 L677 32 L504 454 L493 432 L331 33 L322 20 L305 6 L289 0 L275 0ZM505 747 L871 1649 L136 1650 L140 1635 L502 746 L505 747Z"/></svg>
+  <h1>Gracias por confiar en <span style="white-space:nowrap">A Cuatro</span></h1>
+  <p>Este imán es su acceso directo a nosotros. Si algo necesita ajuste, escríbanos primero: lo resolvemos.</p>
+</header>
+
+<main>
+  <nav class="card" aria-label="Acciones">
+    <a class="btn primary" id="wa" href="#" target="_blank" rel="noopener">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.2-.2Z"/></svg></span>
+      <span><b>Escríbanos por WhatsApp</b><small>Ajustes, dudas o un proyecto nuevo</small></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="btn" id="review" href="#" target="_blank" rel="noopener" hidden>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"/></svg></span>
+      <span><b>Deje su reseña en Google</b><small>Un minuto que ayuda mucho a un taller local</small></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <button class="btn" id="share" type="button">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M19 8v6M16 11h6"/></svg></span>
+      <span><b>Recomiéndenos a alguien</b><small>¿Conoce a alguien que piense en una cocina o closet nuevo?</small></span>
+      <span class="go" aria-hidden="true">›</span>
+    </button>
+    <a class="btn" href="a-cuatro.vcf" download="A Cuatro.vcf">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/></svg></span>
+      <span><b>Guarde nuestro contacto</b><small>Para tenernos a mano en su teléfono</small></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+    <a class="btn" href="https://www.instagram.com/a_cuatro_/" target="_blank" rel="noopener">
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span><b>Síganos en Instagram</b><small>@a_cuatro_ · ideas y proyectos recientes</small></span>
+      <span class="go" aria-hidden="true">›</span>
+    </a>
+  </nav>
+
+  <h2>Cuidado de sus muebles</h2>
+  <section class="care">
+    <details><summary>Limpieza diaria</summary><p>Paño suave apenas húmedo con jabón neutro y seque enseguida. Evite esponjas abrasivas, cloro, amoníaco y limpiadores con solventes.</p></details>
+    <details><summary>Agua y vapor</summary><p>No deje agua acumulada en los bordes ni en las uniones. Al terminar el lavaplatos, espere unos minutos antes de abrirlo para que el vapor no golpee los bordes de los muebles.</p></details>
+    <details><summary>Puertas y gavetas</summary><p>No se apoye ni cuelgue peso de las puertas abiertas. Si una puerta se desalinea o una gaveta roza, escríbanos y coordinamos el ajuste.</p></details>
+    <details><summary>Calor</summary><p>Use protectores bajo ollas calientes y equipos pequeños que generen calor, y mantenga la tostadora, la cafetera, la olla de presión y la freidora de aire alejadas de los muebles altos.</p></details>
+  </section>
+
+  <p class="note">¿Quiere ver más trabajos? <a href="https://acuatropr.github.io/">Visite nuestra página</a></p>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// ===== Configuración: cambie aquí y el QR sigue igual =====
+const CONFIG = {
+  whatsapp: "17873682067",
+  whatsappText: "Hola A Cuatro, soy ___. Les escribo desde el imán sobre: ",
+  googleReview: "",            // pegue aquí el enlace de reseñas de Google (g.page/r/...) para mostrar el botón
+  shareUrl: "https://acuatropr.github.io/",
+  shareText: "Te recomiendo a A Cuatro: hicieron mis muebles a la medida."
+};
+document.getElementById("wa").href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(CONFIG.whatsappText);
+if (CONFIG.googleReview) { const r = document.getElementById("review"); r.href = CONFIG.googleReview; r.hidden = false; }
+const toast = m => { const t = document.getElementById("toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2200); };
+document.getElementById("share").addEventListener("click", async () => {
+  const data = { title: "A Cuatro", text: CONFIG.shareText, url: CONFIG.shareUrl };
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+  } catch (e) { if (e && e.name === "AbortError") return; }
+  window.open("https://wa.me/?text=" + encodeURIComponent(CONFIG.shareText + " " + CONFIG.shareUrl), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
