@@ -58,7 +58,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:3px 0}table{border-collapse:collapse
 #cq{display:block;width:100%;max-width:340px;min-height:46px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 10px;font-size:16px;color:var(--ink)}#ca{min-height:1.5em;font-size:18px}
 .wl td{vertical-align:middle}.wl button{font-weight:600}
 </style></head><body>
-<header><span class="logo" role="img" aria-label="A Cuatro"></span><div><h1>Ana Blanco: guía de taller</h1><p>R0 · 30 dic 2026 · Para revisión, falta liberar para fabricación</p></div></header>
+<header><span class="logo" role="img" aria-label="A Cuatro"></span><div><h1>Ana Blanco: guía de taller</h1><p>R0 · 1 ene 2027 · Para revisión, falta liberar para fabricación</p></div></header>
 <nav role="tablist" aria-label="Secciones"><button role="tab" id="t-m" aria-selected="true">Muebles</button><button role="tab" id="t-c" aria-selected="false">Organizar carritos</button><button role="tab" id="t-b" aria-selected="false">Buscar pieza</button><button role="tab" id="t-h" aria-selected="false">Herrajes</button><button role="tab" id="t-p" aria-selected="false">Pendientes</button></nav>
 <main>
 <section id="vm"><div class="stage"><div class="chips" id="walls"></div><div id="cv"><div id="labs"></div><div id="leg"></div><div id="load">Cargando el modelo 3D…</div></div>
@@ -82,7 +82,9 @@ const AL={R1C22:['Frente del horno','Los 2 frentes de 758.8 × 88.9 mm chocan co
 R1C6:['Faltan 2 nailers','Mozaik dibuja 2 nailers de 128.6 × 44.5 mm que no salieron en el archivo de corte.'],
 R1C12:['Faltan 3 nailers','Mozaik dibuja 3 nailers de 128.6 × 108 mm que no salieron en el archivo de corte.'],
 R1C2:['Zafacón por aprobar','El herraje propuesto es Häfele Matrix 503.15.231. Confirma que esté aprobado antes de perforar.'],
+R1C9:['Nailers después de las gavetas','No pongas el nailer de abajo hasta montar las gavetas. Donde está dibujado choca con la guía de la gaveta de abajo. El de arriba también hay que moverlo, porque choca con la bandeja. Monta las gavetas, verifica dónde no tocan y fija ahí los nailers. El 3D y los huecos de los laterales los muestran en la posición vieja: no te guíes por ellos.'],
 R1N9:['Panel de la neverita','Está 1/2" más alto que la hoja del equipo y macizo pasaría del peso máximo de 10 lb. Confirma antes de cortar.']};
+AL.R1C10=AL.R1C9;
 const LS={get(){try{return JSON.parse(localStorage.getItem('ab-r0')||'{}')}catch{return{}}},set(v){try{localStorage.setItem('ab-r0',JSON.stringify(v))}catch{}}};
 // apertura push: 1 = confirmada, 0 = por definir. [estado, nota]
 const PU={R1C8:[1,'Puerta push con K-Push. Lleva bisagra Silentia+ con cierre suave: confirma si va free swing o K-Push con imán. El marco no tiene tablilla, así que falta definir dónde va el push, a una altura que se alcance.'],
